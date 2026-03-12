@@ -12,6 +12,9 @@ export const buildCountdownSnapshot = (targetIsoDate: string, now: Date = new Da
       years: 0,
       months: 0,
       days: 0,
+      hours: 0,
+      minutes: 0,
+      seconds: 0,
       totalSeconds: 0,
       isExpired: true
     };
@@ -24,6 +27,9 @@ export const buildCountdownSnapshot = (targetIsoDate: string, now: Date = new Da
     years: duration.years ?? 0,
     months: duration.months ?? 0,
     days: duration.days ?? 0,
+    hours: duration.hours ?? 0,
+    minutes: duration.minutes ?? 0,
+    seconds: duration.seconds ?? 0,
     totalSeconds,
     isExpired: false
   };
