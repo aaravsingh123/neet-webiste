@@ -9,11 +9,11 @@ export default async function HomePage(): Promise<JSX.Element> {
       <section className="rounded-3xl border border-white/10 bg-slate-900/70 p-6 shadow-2xl backdrop-blur-xl sm:p-10">
         <p className="text-sm font-medium uppercase tracking-[0.2em] text-brand-400">NEET 2027</p>
         <h1 className="mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl">
-          Live Countdown to the Examination
+          Countdown to NEET UG 2027
         </h1>
         <p className="mt-4 max-w-2xl text-sm text-slate-300 sm:text-base">
-          Exam date is fetched server-side from trusted education portals with automatic revalidation. If
-          online extraction fails, a production-safe fallback date is used.
+          Stay focused and track every moment left until exam day. The target date is fetched server-side from
+          trusted education portals with automatic revalidation and a safe fallback.
         </p>
 
         <div className="mt-8">
